@@ -1,0 +1,135 @@
+{
+  "project": {
+    "name": "The Brew & Bite Cafe, Jhunjhunu",
+    "domain": "Local Cafe Direct Ordering & WhatsApp Storefront + Owner Admin",
+    "market": "Tier-2 India (Jhunjhunu / Sikar, Rajasthan)",
+    "stage": "Design System Locked (Pre-Phase 1 Prototype)"
+  },
+  "brandArchetype": {
+    "mood": "Warm Boutique Artisanal Cafe",
+    "primaryPattern": "airbnb",
+    "secondaryPattern": "stripe",
+    "responsiveLayout": "Full-width editorial desktop with 65/35 Menu + Sticky Live Cart split; single-column app-like mobile with floating cart bar",
+    "colorDistribution": {
+      "storefront": "60-30-10",
+      "admin": "80-15-5"
+    },
+    "guardrails": [
+      "Zero static pill badge sandwiches — render static metadata with inline '·' separators",
+      "Minimum 44px touch targets (48px on primary mobile CTAs)",
+      "Tabular numerals (tabular-nums) on all INR prices, totals, Order IDs, and PIN inputs",
+      "Triple-channel status indicators (Color + Icon + Text Label)",
+      "Airbnb 3-layer warm lift shadow on Storefront cards; Stripe 1px flat surface layering on Admin cards",
+      "Never copy Airbnb #FF385C or Stripe purple-blue gradient"
+    ]
+  },
+  "tokens": {
+    "color": {
+      "light": {
+        "bgCanvas": "#FAF7F2",
+        "bgBackdropDesktop": "#EFE9DF",
+        "surfaceCard": "#FFFFFF",
+        "surfaceSubtle": "#F4EFE7",
+        "surfaceOat": "#F2ECE3",
+        "surfaceHover": "#ECE4D9",
+        "textPrimary": "#1E1611",
+        "textEspresso": "#2C1E16",
+        "textSecondary": "#6B574B",
+        "textMuted": "#877367",
+        "textOnAccent": "#FFFFFF",
+        "actionPrimary": "#D9531E",
+        "actionPrimaryHover": "#BE4516",
+        "actionPrimaryPressed": "#9F3911",
+        "actionLegacyTerracotta": "#E05A2B",
+        "actionDark": "#1E1611",
+        "borderCard": "#EFECE6",
+        "borderDefault": "#DDD4C7",
+        "borderSubtle": "#E5DDD2",
+        "borderMuted": "#CFC3B5",
+        "terracotta50": "#FDF3EF",
+        "terracotta100": "#FAE2D8",
+        "terracotta200": "#F4C1AE",
+        "terracotta300": "#EC9B7E",
+        "terracotta800": "#863114",
+        "terracotta900": "#63240F",
+        "espresso400": "#9E8E81",
+        "espresso600": "#4D3B31",
+        "espresso700": "#3B2B22",
+        "statusSuccess": "#15803D",
+        "statusSuccessBg": "#DCFCE7",
+        "statusWarning": "#B45309",
+        "statusWarningBg": "#FEF3C7",
+        "statusError": "#B91C1C",
+        "statusErrorBg": "#FEE2E2",
+        "statusInfo": "#1D4ED8",
+        "statusInfoBg": "#DBEAFE",
+        "whatsappBg": "#F0F7F1",
+        "whatsappSoft": "#E7F8EE",
+        "whatsappAccent": "#25D366"
+      },
+      "dark": {
+        "bgCanvas": "#14100E",
+        "bgBackdropDesktop": "#0C0908",
+        "surfaceCard": "#1D1714",
+        "surfaceSubtle": "#28201B",
+        "surfaceHover": "#332923",
+        "textPrimary": "#F5EFE8",
+        "textSecondary": "#B8A99E",
+        "textMuted": "#8F8075",
+        "actionPrimary": "#F07447",
+        "borderDefault": "#3E322B",
+        "statusSuccess": "#4ADE80",
+        "statusSuccessBg": "#143322",
+        "statusWarning": "#FBBF24",
+        "statusWarningBg": "#3B280D",
+        "statusError": "#F87171",
+        "statusErrorBg": "#3F1515",
+        "statusInfo": "#60A5FA",
+        "statusInfoBg": "#172554",
+        "whatsappBgDark": "#112E1F"
+      }
+    },
+    "typography": {
+      "display": "Fraunces",
+      "body": "Plus Jakarta Sans",
+      "mono": "JetBrains Mono",
+      "hindiFallback": "Noto Sans Devanagari",
+      "displayWeights": [600, 700],
+      "bodyWeights": [400, 500, 600, 700]
+    },
+    "spacing": {
+      "grid": "8pt",
+      "scale": [4, 8, 12, 16, 20, 24, 32, 48, 64]
+    },
+    "radius": {
+      "fssai": "4px",
+      "stepper": "8px",
+      "button": "12px",
+      "input": "12px",
+      "photo": "12px",
+      "adminCard": "12px",
+      "banner": "16px",
+      "storefrontCard": "20px",
+      "bottomSheet": "24px",
+      "circle": "9999px"
+    },
+    "shadows": {
+      "storefrontCard": "0 0 0 1px rgba(44, 30, 22, 0.04), 0 2px 6px rgba(44, 30, 22, 0.05), 0 4px 10px rgba(44, 30, 22, 0.07)",
+      "floatingBar": "0 8px 24px rgba(44, 30, 22, 0.18), 0 2px 6px rgba(44, 30, 22, 0.08)",
+      "bottomSheet": "0 -8px 32px rgba(44, 30, 22, 0.16)",
+      "adminCard": "none"
+    },
+    "motion": {
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "fast": "140ms",
+      "normal": "220ms",
+      "sheet": "260ms"
+    }
+  },
+  "completedGates": [
+    "GATE-1-FIRST-PRINCIPLES",
+    "GATE-2-IA-AND-FLOWS",
+    "GATE-3-BRAND-AND-TOKEN-LOCK"
+  ],
+  "nextStep": "Phase 1 Client Approval Interactive Prototype (/ Storefront + /admin Demo)"
+}

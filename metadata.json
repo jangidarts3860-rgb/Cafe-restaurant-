@@ -1,0 +1,6 @@
+{
+  "name": "The Brew & Bite Cafe, Jhunjhunu",
+  "description": "Direct ordering storefront and owner admin demo for The Brew & Bite Cafe in Jhunjhunu. Order cold coffee, burgers, snacks, wood-fired pizza, and celebration cakes with zero app fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
